@@ -2,11 +2,16 @@ name: "Embedded - Task"
 description: "Track a unit of work."
 title: "[Embedded][Task]: "
 labels: ["task"]
+type: Task
+assignees: ["gnanasundarrajk-merasplugins"]
 projects: ["plugzmart-official/11"]
 body:
   - type: markdown
     attributes:
       value: "Thanks for filing this with the **Embedded Team**. This issue is added to the team project automatically."
+  - type: markdown
+    attributes:
+      value: "**Assignee:** this is assigned to @gnanasundarrajk-merasplugins by default; change it if you know who will do the work. **Dates:** after creating this issue, set **Start date** and **Target date** in the right sidebar (date picker). Issues without both dates are labelled `needs-dates` and the assignees are pinged."
   - type: textarea
     id: description
     attributes:
@@ -61,14 +66,6 @@ body:
       default: 2
     validations:
       required: true
-  - type: input
-    id: target_date
-    attributes:
-      label: "Target date"
-      description: "Desired completion date (optional)."
-      placeholder: "YYYY-MM-DD"
-    validations:
-      required: false
   - type: textarea
     id: context
     attributes:
